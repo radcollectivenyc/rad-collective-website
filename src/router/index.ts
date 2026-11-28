@@ -4,6 +4,7 @@ import AboutView from '@/views/AboutView.vue'
 import PolicyView from '@/views/PolicyView.vue'
 import LetterToCityCouncil from '@/views/policy/LetterToCityCouncil.vue'
 import EmailCouncilMember from '@/views/policy/EmailCouncilMember.vue'
+import CallYourReps from '@/views/policy/CallYourReps.vue'
 import Event20261005Testimony from '@/views/policy/Event20261005Testimony.vue'
 import Event20261016Testimony from '@/views/policy/Event20261016Testimony.vue'
 import BlogView from '@/views/BlogView.vue'
@@ -42,6 +43,11 @@ const router = createRouter({
           path: 'email-your-council-member',
           name: 'email-your-council-member',
           component: EmailCouncilMember,
+        },
+        {
+          path: 'call-your-reps',
+          name: 'call-your-reps',
+          component: CallYourReps,
         },
         {
           path: '2026-10-05-testimony',
