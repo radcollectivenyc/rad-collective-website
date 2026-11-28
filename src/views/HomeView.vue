@@ -60,7 +60,7 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
   import { ref } from 'vue'
   const email = ref('')
   const first = ref('')
@@ -68,7 +68,7 @@
 
   const attemptedSubmit = ref(false)
 
-  const subscribeToMailingList = (emailAddress, firstName, lastName) => {
+  const subscribeToMailingList = (emailAddress: string, firstName: string, lastName: string) => {
     attemptedSubmit.value = true;
     if (emailAddress && firstName && lastName) {
       window.location.href = `https://radnyc.us16.list-manage.com/subscribe/post?u=9018387db6724adec5c864ae6&id=f15ad2ec50&f_id=00351be1f0&EMAIL=${emailAddress}&FNAME=${firstName}&LNAME=${lastName}`

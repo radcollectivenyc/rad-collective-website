@@ -29,7 +29,7 @@
           <p>Your representative: <strong>{{ member.name }}</strong>, {{ districtLabel(member) }}</p>
           <a class="orange-button" :href="`tel:${member.phone}`">Call {{ member.phone }}</a>
           <div class="doodle-box">
-            <div class="note">Here's a script we wrote if you'd like to use it, but feel free to say it in your own words! You'll most likely talk to a staffer or leave a voicemail, and that's totally fine.</div>
+            <div class="note">Here's a script we wrote if you'd like to use it, but feel free to say it in your own words! You'll most likely talk to a staffer or leave a voicemail, and that's totally fine. Nervous about calling? Call after 5 PM Eastern and you'll most likely just leave a voicemail.</div>
             <p v-for="line in script" :key="line">{{ line }}</p>
           </div>
         </template>
