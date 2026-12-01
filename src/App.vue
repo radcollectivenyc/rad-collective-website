@@ -9,7 +9,7 @@
         <RouterLink class="header-nav-link" to="/about">ABOUT US</RouterLink>
         <RouterLink class="header-nav-link" to="/policy">POLICY</RouterLink>
         <RouterLink class="header-nav-link" to="/blog">BLOG</RouterLink>
-        <RouterLink class="header-nav-link" to="/power-map">POWER MAP</RouterLink>
+        <!-- <RouterLink class="header-nav-link" to="/power-map">POWER MAP</RouterLink> -->
         <!-- <RouterLink class="header-nav-link" to="/htmlDay2026">HTML DAY 2026</RouterLink> -->
       </nav>
       <div class="header-nav-desktop-icons">

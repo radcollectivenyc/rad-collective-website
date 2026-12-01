@@ -81,11 +81,11 @@ const router = createRouter({
         },
       ],
     },
-    {
-      path: '/power-map',
-      name: 'power-map',
-      component: PowerMapView,
-    },
+    // {
+    //   path: '/power-map',
+    //   name: 'power-map',
+    //   component: PowerMapView,
+    // },
     {
       path: '/htmlDay2026',
       name: 'html-day-2026',
